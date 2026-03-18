@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+joblib
+tensorflow
+tf_keras
+scikit-learn
+python-dotenv
+google-genai
+PyWavelets
